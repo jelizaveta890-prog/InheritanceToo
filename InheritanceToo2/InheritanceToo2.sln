@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InheritanceToo2", "InheritanceToo2\InheritanceToo2.csproj", "{B0F2C267-5EEB-41DB-A7AC-94E9DBF69F15}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0F2C267-5EEB-41DB-A7AC-94E9DBF69F15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0F2C267-5EEB-41DB-A7AC-94E9DBF69F15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0F2C267-5EEB-41DB-A7AC-94E9DBF69F15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0F2C267-5EEB-41DB-A7AC-94E9DBF69F15}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E1C40A19-0AEF-4F16-A816-D4BC3B8849C6}
+	EndGlobalSection
+EndGlobal
